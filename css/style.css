@@ -1,0 +1,85 @@
+/*Start header home section  */
+
+.header-home{
+
+background-image: url(../img_t1/download.jpg);
+
+
+
+}
+
+.header-home h2 {
+
+    background-color:rgba(0, 139, 139, 0.364);
+    padding: 40px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-right: 80px;
+    color:white;
+    border-radius: 35px;
+
+}
+
+
+/*end header home section  */
+
+
+
+/*Start school home section  */
+.school-home hr{
+display:block;  
+width: 210px;
+margin: auto;
+height: 5px;
+color: burlywood; 
+border-radius: 15px;
+background-color:rgba(255, 0, 0, 0.666);
+margin-bottom:60px ;
+}
+
+ .ahmed{
+    margin: auto;
+    font-size:35px;
+    font-family:cursive;
+}
+
+.school-home h4{
+    font-size: 25px;
+    color:darkturquoise;
+}
+/*End school home section  */
+
+/*Start touch home section  */
+
+.touch-home{
+
+background-image: url(../img_t1/Path\ 62.png),
+url(../img_t1/i-love-my-job-so-much_329181-2178.png);
+
+
+}
+
+.touch-home h2{
+    font-family: cursive;
+    color: whitesmoke;
+}
+
+.touch-home h5{
+    margin-top: 15px ;
+    margin-bottom: 15px;
+    color:darkturquoise;
+}
+
+
+
+/*End touch home section  */
+
+
+
+/*Start Footer home section  */
+.footer-home{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    background-color:rgba(0, 100, 60, 0.73);
+    
+}
+/*End Footer home section  */
